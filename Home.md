@@ -16,6 +16,7 @@ Create documentation for your program.  Use the best practices that you have lea
 
 
 44 seem to be the sweet spot.
+
 ![Javafx output for 45 degrees of the Fibonacci Sequence](https://user-images.githubusercontent.com/69166570/95689018-1b14f100-0bdc-11eb-87ca-d89a52302320.png)
 
 I did fifty in this picture.
