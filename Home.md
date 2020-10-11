@@ -13,6 +13,8 @@ Part II.
 
 Create documentation for your program.  Use the best practices that you have learned in this module.
 
+[Javadocs](https://lbulletproof.github.io/FibonacciProject/)
+
 
 
 45 degrees of the Fibonacci sequence seemed to be the sweet spot.
