@@ -19,7 +19,7 @@ Create documentation for your program.  Use the best practices that you have lea
 
 I did fifty in this picture.
 
-
+![Javafx output for 50 degrees of Fibanacci](![image](https://user-images.githubusercontent.com/69166570/95688732-4d255380-0bda-11eb-9515-201ca30215b5.png))
 
 
 
