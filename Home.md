@@ -19,7 +19,7 @@ Create documentation for your program.  Use the best practices that you have lea
 
 45 degrees of the Fibonacci sequence seemed to be the sweet spot.
 
-
+![](https://user-images.githubusercontent.com/69166570/95693989-5ecc2280-0bfd-11eb-84c0-f57bb6d2b1ed.png)
 
 
 
